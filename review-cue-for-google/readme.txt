@@ -1,5 +1,5 @@
 === Review Cue for Google ===
-Contributors: reviewcue
+Contributors: petrochang
 Tags: google reviews, review funnel, feedback, booking, customer reviews
 Requires at least: 6.4
 Tested up to: 7.2
@@ -59,7 +59,7 @@ This plugin connects to the following external services only as described:
 
 1. Customer landing page with the Google review button and private feedback form (mobile).
 2. Admin overview with funnel statistics and integration health.
-3. Quick-start wizard: paste the connection block, confirm the Google link, send a test invite.
+3. Quick-start wizard: confirm the Google link and send a test invite.
 4. Invites list with delivery status, cooldown and opt-out state.
 5. Settings with brand colours, delivery and privacy options.
 
